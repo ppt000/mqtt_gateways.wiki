@@ -34,9 +34,7 @@ it so far and that's why I have not posted this on PyPI (yet?).  I am not sure e
 
 [[More...|Installation]]
 
-From this 'root' directory run::
-
-    python -m mqtt_gateways.dummy.dummy2mqtt
+From this 'root' directory run python -m mqtt_gateways.dummy.dummy2mqtt
 
 
 Usage

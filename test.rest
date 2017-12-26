@@ -1,4 +1,0 @@
-**This is a test rst page.**
-
-Test
-=====
