@@ -1,6 +1,3 @@
-MQTT_Gateways
-=============
-
 A Framework to Build Consistent Gateways to an MQTT Network
 
 Project Objective
