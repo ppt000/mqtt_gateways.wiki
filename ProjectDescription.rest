@@ -36,10 +36,12 @@ be addressed with a particular name, or worse, with an id that might change each
 the addressing system needs to be based on real-life concepts that are less likely to change with time, if at all.  These concepts
 are essentially the characteristics of a device that, taken together, define hopefully uniquely that device.
 Empirically, I have found that the following characteristics could be enough to define a device:
+
 - function: what the device does (lighting, security, audiovideo, ...);
 - location: where is the device or where it's action is being felt (an audio amplifier might be in a basement but it is powering speakers in the bedroom);
 - gateway: which application is managing that device, if any;
 - device: a unique identifier for the device, as a last resort.
+
 Any message having a combination of these characteristics (but not necessarily all of them) shoud be able to address properly
 a device.
 
@@ -47,6 +49,7 @@ Content
 -------
 
 The content of a message in the context of domestic IoT can be split into:
+
 - a type: *command* for messages that are requiring an action to be performed, or *status* for messages
 that only broadcast to interested parties that some status has changed;
 - a characteristic of the device that needs to be changed in case of a *command*, or that needs to broadcast
